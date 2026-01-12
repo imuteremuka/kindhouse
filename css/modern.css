@@ -133,6 +133,51 @@ body {
     gap: var(--space-lg);
 }
 
+.nav-search {
+    display: flex;
+    align-items: center;
+    background: var(--gray-light);
+    border: 1px solid var(--gray);
+    border-radius: var(--radius-full);
+    padding: 0.5rem 1rem;
+    transition: all var(--transition-normal);
+}
+
+.nav-search:focus-within {
+    background: white;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--dark);
+    font-size: 0.9rem;
+    width: 200px;
+}
+
+.search-input::placeholder {
+    color: var(--gray);
+}
+
+.search-btn {
+    background: transparent;
+    border: none;
+    color: var(--gray);
+    cursor: pointer;
+    padding: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color var(--transition-normal);
+}
+
+.search-btn:hover {
+    color: var(--primary);
+}
+
 .nav-link {
     color: var(--dark);
     text-decoration: none;
@@ -184,7 +229,7 @@ body {
     $HERO SECTION
 *------------------------------------*/
 .hero {
-    min-height: 100vh;
+    min-height: 40vh;
     display: flex;
     align-items: center;
     position: relative;
@@ -411,6 +456,7 @@ section {
 *------------------------------------*/
 .about {
     background: white;
+    padding-top: var(--space-xl);
 }
 
 .about-content {
@@ -984,6 +1030,10 @@ section {
     
     .nav-toggle.active .bar:nth-child(3) {
         transform: rotate(-45deg) translate(7px, -6px);
+    }
+    
+    .nav-search {
+        display: none;
     }
     
     .hero-content {
